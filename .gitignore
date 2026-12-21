@@ -6,6 +6,8 @@
 !agents/
 !/skills
 /skills/synced/
+/skills/.trash/
+/skills/*-workspace/
 !/plugins
 !/.claude-plugin
 !/scripts
