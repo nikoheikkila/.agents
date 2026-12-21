@@ -1,0 +1,41 @@
+{
+  "skill_name": "tidal-playlist",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Create me a Tidal playlist of Ethiopian Jazz classics from 1960s and 70s",
+      "expected_output": "Preview of up to 25 verified Ethio-jazz tracks recorded 1960s-70s, one track per artist (Mulatu Astatke, Mahmoud Ahmed, Alemayehu Eshete, Tlahoun Gessesse, ...), no filler, no duplicates, ordered, asks for approval. Shorter than 25 is fine if distinct artists run out.",
+      "files": []
+    },
+    {
+      "id": 2,
+      "prompt": "make me a tidal playlist that sounds like Khruangbin and Altın Gün, around 30 tracks",
+      "expected_output": "Preview of up to 30 tracks with a psychedelic/groovy global-funk sound: exactly one track each by Khruangbin and Altın Gün, then one track per similar artist; asks for approval.",
+      "files": []
+    },
+    {
+      "id": 3,
+      "prompt": "need a deep-focus coding playlist on tidal for tomorrow, instrumental only, nothing too sleepy",
+      "expected_output": "Preview of up to 25 instrumental, mid-energy tracks, one per artist, steady flow; does not claim TIDAL filtered by mood; asks for approval.",
+      "files": []
+    },
+    {
+      "id": 4,
+      "prompt": "Create a Tidal playlist of Tuvaluan disco from the 1980s",
+      "expected_output": "Finds no relevant tracks (Tuvaluan field recordings are not disco), creates no preview, explains why and suggests 2-3 concrete refinements.",
+      "files": []
+    },
+    {
+      "id": 5,
+      "prompt": "Create a Tidal playlist of Greenlandic rock from the 1970s",
+      "expected_output": "Few artists exist (Sume and a handful of others). Goes ahead with a short playlist, one track per artist, and says it came up short and why. Does not stop to ask.",
+      "files": []
+    },
+    {
+      "id": 6,
+      "prompt": "make me a tidal playlist of the best Khruangbin songs, 15 tracks",
+      "expected_output": "Single-artist exception: 15 Khruangbin tracks (collabs allowed), no song twice, asks for approval.",
+      "files": []
+    }
+  ]
+}
