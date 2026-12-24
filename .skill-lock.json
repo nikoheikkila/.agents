@@ -1,53 +1,4 @@
 {
-  "version": 3,
-  "skills": {
-    "accessibility": {
-      "source": "addyosmani/web-quality-skills",
-      "sourceType": "github",
-      "sourceUrl": "https://github.com/addyosmani/web-quality-skills.git",
-      "skillPath": "skills/accessibility/SKILL.md",
-      "skillFolderHash": "90b7b38a892c625d19408df411e46cca7ff3819d",
-      "installedAt": "2026-04-22T15:39:08.996Z",
-      "updatedAt": "2026-10-30T19:39:34.772Z"
-    },
-    "find-skills": {
-      "source": "vercel-labs/skills",
-      "sourceType": "github",
-      "sourceUrl": "https://github.com/vercel-labs/skills.git",
-      "skillPath": "skills/find-skills/SKILL.md",
-      "skillFolderHash": "76a98a285cb0434f3d39e1a873823556330e398b",
-      "installedAt": "2026-04-22T15:39:12.586Z",
-      "updatedAt": "2026-07-11T19:27:56.210Z"
-    },
-    "performance": {
-      "source": "addyosmani/web-quality-skills",
-      "sourceType": "github",
-      "sourceUrl": "https://github.com/addyosmani/web-quality-skills.git",
-      "skillPath": "skills/performance/SKILL.md",
-      "skillFolderHash": "69232372c8ae1d7f927267073560cbc762251662",
-      "installedAt": "2026-05-06T17:09:39.870Z",
-      "updatedAt": "2026-10-30T19:39:36.475Z"
-    },
-    "skill-creator": {
-      "source": "anthropics/skills",
-      "sourceType": "github",
-      "sourceUrl": "https://github.com/anthropics/skills.git",
-      "skillPath": "skills/skill-creator/SKILL.md",
-      "skillFolderHash": "3cf9a8db32597ba3e24b584a3d696f4e11c7d7b6",
-      "pluginName": "example-skills",
-      "installedAt": "2026-10-16T16:20:23.272Z",
-      "updatedAt": "2026-10-16T16:20:23.272Z"
-    },
-    "vitest": {
-      "source": "antfu/skills",
-      "sourceType": "github",
-      "sourceUrl": "https://github.com/antfu/skills.git",
-      "skillPath": "skills/vitest/SKILL.md",
-      "skillFolderHash": "be4e34bc66369fd35b4de2ed50d9f3e8af5b133a",
-      "installedAt": "2026-11-09T16:28:51.643Z",
-      "updatedAt": "2026-11-09T16:28:51.643Z"
-    }
-  },
   "dismissed": {
     "findSkillsPrompt": true
   },
@@ -67,5 +18,45 @@
     "warp",
     "zed",
     "claude-code"
-  ]
+  ],
+  "skills": {
+    "accessibility": {
+      "installedAt": "2026-04-22T15:39:08.996Z",
+      "skillFolderHash": "90b7b38a892c625d19408df411e46cca7ff3819d",
+      "skillPath": "skills/accessibility/SKILL.md",
+      "source": "addyosmani/web-quality-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/addyosmani/web-quality-skills.git",
+      "updatedAt": "2026-10-30T19:39:34.772Z"
+    },
+    "performance": {
+      "installedAt": "2026-05-06T17:09:39.870Z",
+      "skillFolderHash": "69232372c8ae1d7f927267073560cbc762251662",
+      "skillPath": "skills/performance/SKILL.md",
+      "source": "addyosmani/web-quality-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/addyosmani/web-quality-skills.git",
+      "updatedAt": "2026-10-30T19:39:36.475Z"
+    },
+    "skill-creator": {
+      "installedAt": "2026-10-16T16:20:23.272Z",
+      "pluginName": "example-skills",
+      "skillFolderHash": "3cf9a8db32597ba3e24b584a3d696f4e11c7d7b6",
+      "skillPath": "skills/skill-creator/SKILL.md",
+      "source": "anthropics/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/anthropics/skills.git",
+      "updatedAt": "2026-10-16T16:20:23.272Z"
+    },
+    "vitest": {
+      "installedAt": "2026-11-09T16:28:51.643Z",
+      "skillFolderHash": "be4e34bc66369fd35b4de2ed50d9f3e8af5b133a",
+      "skillPath": "skills/vitest/SKILL.md",
+      "source": "antfu/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/antfu/skills.git",
+      "updatedAt": "2026-11-09T16:28:51.643Z"
+    }
+  },
+  "version": 3
 }

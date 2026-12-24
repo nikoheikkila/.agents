@@ -1,7 +1,6 @@
 ---
 name: "implement"
-description: "Implement the changes with parallel subagents after the plan has been accepted. Runs simplification, code
-review, and security review after the task is done."
+description: "Implement the changes with parallel subagents after the plan has been accepted. Runs simplification, code review, and security review after the task is done."
 disable-model-invocation: true
 arguments: [model, effort]
 argument-hint: "[model] [effort]"
