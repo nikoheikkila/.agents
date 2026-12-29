@@ -7,7 +7,8 @@ argument-hint: "[model] [effort]"
 ---
 
 The user has accepted the plan output from Plan mode.
-Your task is to dispatch parallel $model subagents with $effort effort level to implement the plan.
+Dispatch $model subagents with $effort effort level to implement the plan. Run parts of the plan in parallel only when they
+are independent of each other and each is a sizeable piece of work. Give small or dependent parts to a single subagent, in order.
 
 Run `/simplify`, `/code-review`, and `/security-review` skills once ready. Consider all the findings from review rounds
 and ask user before discarding a finding.
